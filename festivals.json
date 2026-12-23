@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "festivals": [
+    {
+      "id": "winter", "start": "12-15", "end": "01-07", "emoji": "❄️",
+      "title": { "en": "Winter Festival", "tr": "Kış Festivali" },
+      "tagline": { "en": "Frosty bottles for the end of the year.", "tr": "Yıl sonuna özel buz tutmuş şişeler." },
+      "twist": "ice", "fruit": "cc", "theme": "winterGreenhouse"
+    },
+    {
+      "id": "blueberry", "start": "01-18", "end": "01-27", "emoji": "🫐",
+      "title": { "en": "Blueberry Frost", "tr": "Yaban Mersini Ayazı" },
+      "tagline": { "en": "Cold nights, hidden berries.", "tr": "Soğuk geceler, gizli meyveler." },
+      "twist": "mystery", "fruit": "bb", "theme": "midnightOasis"
+    },
+    {
+      "id": "strawberry", "start": "02-07", "end": "02-16", "emoji": "🍓",
+      "title": { "en": "Strawberry Hearts", "tr": "Çilekli Kalpler" },
+      "tagline": { "en": "Two fruits, one right order.", "tr": "İki meyve, tek doğru sıra." },
+      "twist": "order", "fruit": "st", "theme": "sunsetBeach"
+    },
+    {
+      "id": "spring", "start": "03-15", "end": "03-24", "emoji": "🌸",
+      "title": { "en": "Spring Blossom", "tr": "Bahar Şenliği" },
+      "tagline": { "en": "Tiny carafes for fresh kiwis.", "tr": "Taze kivilere minik sürahiler." },
+      "twist": "mini", "fruit": "kw", "theme": "classicTropical"
+    },
+    {
+      "id": "kite", "start": "04-17", "end": "04-26", "emoji": "🪁",
+      "title": { "en": "Kite Festival", "tr": "Uçurtma Şenliği" },
+      "tagline": { "en": "Banana skies and playful puzzles.", "tr": "Muz sarısı gökyüzü, neşeli bulmacalar." },
+      "twist": "order", "fruit": "bn", "theme": "sunsetBeach"
+    },
+    {
+      "id": "garden", "start": "05-09", "end": "05-18", "emoji": "🥑",
+      "title": { "en": "Garden Party", "tr": "Bahçe Partisi" },
+      "tagline": { "en": "What is hiding under the avocado?", "tr": "Avokadonun altında ne saklı?" },
+      "twist": "mystery", "fruit": "av", "theme": "classicTropical"
+    },
+    {
+      "id": "solstice", "start": "06-15", "end": "06-24", "emoji": "🍍",
+      "title": { "en": "Summer Solstice", "tr": "Yaz Gündönümü" },
+      "tagline": { "en": "The longest days, the smallest carafes.", "tr": "En uzun günler, en küçük sürahiler." },
+      "twist": "mini", "fruit": "pa", "theme": "goldenSanctuary"
+    },
+    {
+      "id": "splash", "start": "07-12", "end": "07-21", "emoji": "🍉",
+      "title": { "en": "Watermelon Splash", "tr": "Karpuz Şöleni" },
+      "tagline": { "en": "Ice-cold watermelon in July.", "tr": "Temmuzda buz gibi karpuz." },
+      "twist": "ice", "fruit": "wm", "theme": "sunsetBeach"
+    },
+    {
+      "id": "lagoon", "start": "08-08", "end": "08-17", "emoji": "🥭",
+      "title": { "en": "Mango Lagoon", "tr": "Mango Sahili" },
+      "tagline": { "en": "Serve the mangoes in order.", "tr": "Mangoları sırasıyla servis et." },
+      "twist": "order", "fruit": "mg", "theme": "sunsetBeach"
+    },
+    {
+      "id": "harvest", "start": "09-12", "end": "09-21", "emoji": "🍇",
+      "title": { "en": "Grape Harvest", "tr": "Bağ Bozumu" },
+      "tagline": { "en": "Fill the small jugs first.", "tr": "Önce küçük testileri doldur." },
+      "twist": "mini", "fruit": "gr", "theme": "goldenSanctuary"
+    },
+    {
+      "id": "mystery", "start": "10-22", "end": "11-01", "emoji": "🎃",
+      "title": { "en": "Mystery Night", "tr": "Gizemli Gece" },
+      "tagline": { "en": "Nothing is what it seems tonight.", "tr": "Bu gece hiçbir şey göründüğü gibi değil." },
+      "twist": "mystery", "fruit": "gr", "theme": "midnightOasis"
+    },
+    {
+      "id": "lantern", "start": "11-14", "end": "11-23", "emoji": "🏮",
+      "title": { "en": "Lantern Festival", "tr": "Fener Festivali" },
+      "tagline": { "en": "Warm lights, frozen bottles.", "tr": "Sıcak ışıklar, donmuş şişeler." },
+      "twist": "ice", "fruit": "cc", "theme": "midnightOasis"
+    }
+  ]
+}
