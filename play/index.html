@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play Fruit Sort — Download on the App Store</title>
+  <meta name="description" content="Join your friend in Fruit Sort! Open the app or download Fruit Sort on the App Store.">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../lang.js" defer></script>
+  <script>
+    var APP_STORE_URL = "https://apps.apple.com/app/id6838068600";
+
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var level = params.get("level");
+      var deepLink = "fruitsort://play" + (level ? ("?level=" + encodeURIComponent(level)) : "");
+
+      window.addEventListener("DOMContentLoaded", function () {
+        var openBtn = document.getElementById("open-app-btn");
+        var storeBtn = document.getElementById("app-store-btn");
+        var badge = document.getElementById("challenge-level-pill");
+        if (openBtn) openBtn.setAttribute("href", deepLink);
+        if (storeBtn) storeBtn.setAttribute("href", APP_STORE_URL);
+        if (badge && level) {
+          badge.hidden = false;
+          badge.textContent = "🍉 Level " + level + " Challenge";
+        }
+
+        var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+        if (!isIOS) return;
+
+        var leftPage = false;
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) leftPage = true;
+        });
+        window.addEventListener("pagehide", function () {
+          leftPage = true;
+        });
+
+        // Try launching Fruit Sort if installed; otherwise redirect to the App Store.
+        window.location.href = deepLink;
+        window.setTimeout(function () {
+          if (!leftPage) {
+            window.location.replace(APP_STORE_URL);
+          }
+        }, 1400);
+      });
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">
+        <span class="brand-badge" aria-hidden="true">🍉</span>
+        <span>Fruit Sort</span>
+      </a>
+      <div class="nav-wrap">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="tr">TR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">
+        <span data-lang="en">Friend Invite • iOS App Store</span>
+        <span data-lang="tr">Arkadaş Daveti • iOS App Store</span>
+      </span>
+
+      <h1 data-lang="en">Your friend invited you to Fruit Sort!</h1>
+      <h1 data-lang="tr">Arkadaşın seni Fruit Sort oynamaya davet etti!</h1>
+
+      <p class="lead" data-lang="en">
+        Opening Fruit Sort automatically. If the app is not installed on your iPhone, you will be redirected to the App Store in a moment.
+      </p>
+      <p class="lead" data-lang="tr">
+        Fruit Sort otomatik olarak açılıyor. Uygulama iPhone'unda yüklü değilse birkaç saniye içinde App Store'a yönlendirileceksin.
+      </p>
+
+      <div class="pill-row">
+        <span class="pill" id="challenge-level-pill" hidden></span>
+        <span class="pill" data-lang="en">400+ Levels • Weekend Festivals</span>
+        <span class="pill" data-lang="tr">400+ Bölüm • Hafta Sonu Festivalleri</span>
+        <span class="pill" data-lang="en">Zero Ads • Offline Ready</span>
+        <span class="pill" data-lang="tr">Sıfır Reklam • Çevrimdışı</span>
+      </div>
+
+      <div class="hero-actions">
+        <a id="app-store-btn" class="btn btn-primary" href="https://apps.apple.com/app/id6838068600">
+          <span data-lang="en">Download on the App Store</span>
+          <span data-lang="tr">App Store'dan İndir</span>
+        </a>
+        <a id="open-app-btn" class="btn btn-secondary" href="fruitsort://play">
+          <span data-lang="en">Open Fruit Sort</span>
+          <span data-lang="tr">Fruit Sort'u Aç</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="../privacy/"><span data-lang="en">Privacy Policy</span><span data-lang="tr">Gizlilik Politikası</span></a>
+      <a href="../terms/"><span data-lang="en">Terms of Use</span><span data-lang="tr">Kullanım Koşulları</span></a>
+      <a href="../support/"><span data-lang="en">Support</span><span data-lang="tr">Destek</span></a>
+    </div>
+    <div>© 2026 Fruit Sort • Halil Balcı</div>
+  </footer>
+</body>
+</html>
